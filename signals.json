@@ -3537,5 +3537,36 @@
    "Options expire in 0 day(s): pinning and erratic moves near the max-pain level are common.",
    "Max-pain magnet sits against the trade."
   ]
+ },
+ {
+  "id": "2026-12-07T08:57:33.169890+00:00",
+  "created": "2026-12-07T08:57:33.169890+00:00",
+  "checked_until": "2026-12-07T08:57:33.169890+00:00",
+  "notified": 0,
+  "side": "LONG",
+  "setup": "Bias with trend",
+  "grade": "B (mid)",
+  "score": 68,
+  "entry": 3818.008985246931,
+  "entry_type": "Limit pullback",
+  "sl": 3808.844730922154,
+  "tp1": 3827.1732395717077,
+  "tp2": 3836.3374938964844,
+  "rr1": 1.0,
+  "rr2": 2.0,
+  "risk_pts": 9.16425432477672,
+  "offset": 0.0,
+  "price_at_signal": 3820.300048828125,
+  "status": "PENDING",
+  "filled_at": null,
+  "tp1_at": null,
+  "closed_at": null,
+  "close_price": null,
+  "r": null,
+  "reasons": [
+   "Dealer/COT bias agrees with the trade.",
+   "15m and 1h trend both agree."
+  ],
+  "warnings": []
  }
 ]
