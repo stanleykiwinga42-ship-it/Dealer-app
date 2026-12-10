@@ -3568,5 +3568,39 @@
    "15m and 1h trend both agree."
   ],
   "warnings": []
+ },
+ {
+  "id": "2026-12-10T07:32:58.374168+00:00",
+  "created": "2026-12-10T07:32:58.374168+00:00",
+  "checked_until": "2026-12-10T07:32:58.374168+00:00",
+  "notified": 0,
+  "side": "LONG",
+  "setup": "Fade support (Gamma flip)",
+  "grade": "B (mid)",
+  "score": 62,
+  "entry": 3792.7531250000006,
+  "entry_type": "Limit at level",
+  "sl": 3784.1988560267864,
+  "tp1": 3801.307393973215,
+  "tp2": 3809.861662946429,
+  "rr1": 1.0,
+  "rr2": 2.0,
+  "risk_pts": 8.55426897321422,
+  "offset": 0.0,
+  "price_at_signal": 3797.5,
+  "status": "PENDING",
+  "filled_at": null,
+  "tp1_at": null,
+  "closed_at": null,
+  "close_price": null,
+  "r": null,
+  "reasons": [
+   "Dealer/COT bias agrees with the trade.",
+   "Positive gamma: fading levels fits."
+  ],
+  "warnings": [
+   "Trend on the 15m/1h chart is against this trade.",
+   "Options expire in 0 day(s): pinning and erratic moves near the max-pain level are common."
+  ]
  }
 ]
