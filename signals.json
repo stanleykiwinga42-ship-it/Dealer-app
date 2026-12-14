@@ -3602,5 +3602,39 @@
    "Trend on the 15m/1h chart is against this trade.",
    "Options expire in 0 day(s): pinning and erratic moves near the max-pain level are common."
   ]
+ },
+ {
+  "id": "2026-12-14T16:25:41.128650+00:00",
+  "created": "2026-12-14T16:25:41.128650+00:00",
+  "checked_until": "2026-12-14T16:25:41.128650+00:00",
+  "notified": 0,
+  "side": "SHORT",
+  "setup": "Trend continuation (negative gamma)",
+  "grade": "B (mid)",
+  "score": 69,
+  "entry": 3702.1177586146764,
+  "entry_type": "Limit pullback",
+  "sl": 3712.9891836983816,
+  "tp1": 3691.2463335309712,
+  "tp2": 3680.374908447266,
+  "rr1": 1.0,
+  "rr2": 2.0,
+  "risk_pts": 10.871425083705162,
+  "offset": 0.0,
+  "price_at_signal": 3699.39990234375,
+  "status": "PENDING",
+  "filled_at": null,
+  "tp1_at": null,
+  "closed_at": null,
+  "close_price": null,
+  "r": null,
+  "reasons": [
+   "Dealer/COT bias agrees with the trade.",
+   "15m and 1h trend both agree.",
+   "Negative gamma: moves extend, trend trade fits."
+  ],
+  "warnings": [
+   "Options expire in 0 day(s): pinning and erratic moves near the max-pain level are common."
+  ]
  }
 ]
