@@ -3636,5 +3636,36 @@
   "warnings": [
    "Options expire in 0 day(s): pinning and erratic moves near the max-pain level are common."
   ]
+ },
+ {
+  "id": "2026-12-16T06:13:46.152261+00:00",
+  "created": "2026-12-16T06:13:46.152261+00:00",
+  "checked_until": "2026-12-16T06:13:46.152261+00:00",
+  "notified": 0,
+  "side": "SHORT",
+  "setup": "Bias with trend",
+  "grade": "B (mid)",
+  "score": 64,
+  "entry": 3705.355250767299,
+  "entry_type": "Limit pullback",
+  "sl": 3713.1766444614955,
+  "tp1": 3697.5338570731024,
+  "tp2": 3689.712463378906,
+  "rr1": 1.0,
+  "rr2": 2.0,
+  "risk_pts": 7.8213936941965585,
+  "offset": 0.0,
+  "price_at_signal": 3703.39990234375,
+  "status": "PENDING",
+  "filled_at": null,
+  "tp1_at": null,
+  "closed_at": null,
+  "close_price": null,
+  "r": null,
+  "reasons": [
+   "Dealer/COT bias agrees with the trade.",
+   "15m and 1h trend both agree."
+  ],
+  "warnings": []
  }
 ]
