@@ -3641,7 +3641,7 @@
   "id": "2026-12-16T06:13:46.152261+00:00",
   "created": "2026-12-16T06:13:46.152261+00:00",
   "checked_until": "2026-12-16T06:13:46.152261+00:00",
-  "notified": 0,
+  "notified": 1,
   "side": "SHORT",
   "setup": "Bias with trend",
   "grade": "B (mid)",
@@ -3656,6 +3656,37 @@
   "risk_pts": 7.8213936941965585,
   "offset": 0.0,
   "price_at_signal": 3703.39990234375,
+  "status": "MISSED",
+  "filled_at": null,
+  "tp1_at": null,
+  "closed_at": "2026-12-16T06:31:00+00:00",
+  "close_price": null,
+  "r": 0.0,
+  "reasons": [
+   "Dealer/COT bias agrees with the trade.",
+   "15m and 1h trend both agree."
+  ],
+  "warnings": []
+ },
+ {
+  "id": "2026-12-16T17:16:07.964604+00:00",
+  "created": "2026-12-16T17:16:07.964604+00:00",
+  "checked_until": "2026-12-16T17:16:07.964604+00:00",
+  "notified": 0,
+  "side": "SHORT",
+  "setup": "Trend continuation (negative gamma)",
+  "grade": "A (strong)",
+  "score": 76,
+  "entry": 3647.74991280692,
+  "entry_type": "Limit pullback",
+  "sl": 3659.1499546595983,
+  "tp1": 3636.3498709542414,
+  "tp2": 3624.949829101563,
+  "rr1": 1.0,
+  "rr2": 2.0,
+  "risk_pts": 11.400041852678442,
+  "offset": 0.0,
+  "price_at_signal": 3644.89990234375,
   "status": "PENDING",
   "filled_at": null,
   "tp1_at": null,
@@ -3664,8 +3695,11 @@
   "r": null,
   "reasons": [
    "Dealer/COT bias agrees with the trade.",
-   "15m and 1h trend both agree."
+   "15m and 1h trend both agree.",
+   "Negative gamma: moves extend, trend trade fits."
   ],
-  "warnings": []
+  "warnings": [
+   "Options expire in 0 day(s): pinning and erratic moves near the max-pain level are common."
+  ]
  }
 ]
