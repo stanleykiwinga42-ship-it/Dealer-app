@@ -3701,5 +3701,40 @@
   "warnings": [
    "Options expire in 0 day(s): pinning and erratic moves near the max-pain level are common."
   ]
+ },
+ {
+  "id": "2026-12-17T20:46:52.872407+00:00",
+  "created": "2026-12-17T20:46:52.872407+00:00",
+  "checked_until": "2026-12-17T20:46:52.872407+00:00",
+  "notified": 0,
+  "side": "LONG",
+  "setup": "Trend continuation (negative gamma)",
+  "grade": "A (strong)",
+  "score": 70,
+  "entry": 3729.626787458147,
+  "entry_type": "Limit pullback",
+  "sl": 3722.1339372907364,
+  "tp1": 3737.119637625558,
+  "tp2": 3744.6124877929688,
+  "rr1": 1.0,
+  "rr2": 2.0,
+  "risk_pts": 7.492850167410779,
+  "offset": 0.0,
+  "price_at_signal": 3731.5,
+  "status": "PENDING",
+  "filled_at": null,
+  "tp1_at": null,
+  "closed_at": null,
+  "close_price": null,
+  "r": null,
+  "reasons": [
+   "Dealer/COT bias agrees with the trade.",
+   "15m and 1h trend both agree.",
+   "Negative gamma: moves extend, trend trade fits.",
+   "Max-pain magnet sits in the direction of the trade."
+  ],
+  "warnings": [
+   "Options expire in 0 day(s): pinning and erratic moves near the max-pain level are common."
+  ]
  }
 ]
