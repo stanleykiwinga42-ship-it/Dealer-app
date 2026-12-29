@@ -3860,5 +3860,39 @@
   "warnings": [
    "Options expire in 0 day(s): pinning and erratic moves near the max-pain level are common."
   ]
+ },
+ {
+  "id": "2026-12-29T11:15:15.054909+00:00",
+  "created": "2026-12-29T11:15:15.054909+00:00",
+  "checked_until": "2026-12-29T11:15:15.054909+00:00",
+  "notified": 0,
+  "side": "LONG",
+  "setup": "Fade support (Gamma flip)",
+  "grade": "B (mid)",
+  "score": 60,
+  "entry": 3603.3900274658204,
+  "entry_type": "Limit at level",
+  "sl": 3597.892915300642,
+  "tp1": 3608.8871396309987,
+  "tp2": 3614.384251796177,
+  "rr1": 1.0,
+  "rr2": 2.0,
+  "risk_pts": 5.4971121651783506,
+  "offset": 0.0,
+  "price_at_signal": 3607.89990234375,
+  "status": "PENDING",
+  "filled_at": null,
+  "tp1_at": null,
+  "closed_at": null,
+  "close_price": null,
+  "r": null,
+  "reasons": [
+   "Dealer/COT bias agrees with the trade.",
+   "Positive gamma: fading levels fits."
+  ],
+  "warnings": [
+   "Trend on the 15m/1h chart is against this trade.",
+   "Options expire in 0 day(s): pinning and erratic moves near the max-pain level are common."
+  ]
  }
 ]
